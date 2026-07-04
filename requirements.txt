@@ -1,0 +1,24 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# LangChain & AI
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-google-genai==0.0.5
+langchain-community==0.0.10
+openai==1.6.1
+google-generativeai==0.3.2
+
+# Vector Database
+faiss-cpu==1.7.4
+
+# Utilities
+python-dotenv==1.0.0
+tiktoken==0.5.2
+tenacity==8.2.3
+
+# Development
+httpx==0.26.0

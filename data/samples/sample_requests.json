@@ -1,0 +1,114 @@
+{
+  "example_requests": [
+    {
+      "name": "Login Issue",
+      "description": "Customer cannot access their account",
+      "request": {
+        "ticket_text": "I cannot log into my account. I've tried resetting my password twice but still getting 'invalid credentials' error. My email is john@example.com. This is urgent as I need to access my files for a meeting today.",
+        "priority": "high",
+        "customer_id": "CUST-12345"
+      }
+    },
+    {
+      "name": "Billing Dispute",
+      "description": "Customer sees unexpected charge",
+      "request": {
+        "ticket_text": "I was charged $49.99 yesterday but I canceled my subscription last month. I need this refunded immediately. My account shows the subscription was canceled on November 15th. This is unacceptable!",
+        "priority": "high",
+        "category": "billing",
+        "customer_id": "CUST-67890"
+      }
+    },
+    {
+      "name": "Performance Issue",
+      "description": "Application running slowly",
+      "request": {
+        "ticket_text": "The application has been extremely slow for the past 3 days. Pages take over 30 seconds to load and I keep getting timeout errors. I've tried different browsers (Chrome, Firefox, Edge) and the problem persists. My internet connection is fine - tested 100Mbps. Please help!",
+        "priority": "medium",
+        "customer_id": "CUST-11111"
+      }
+    },
+    {
+      "name": "Feature Request",
+      "description": "Customer suggests new feature",
+      "request": {
+        "ticket_text": "It would be really helpful if the dashboard could show weekly trends in addition to the monthly view. Many of our team meetings are weekly and the monthly view doesn't give us the granularity we need for our planning sessions.",
+        "priority": "low",
+        "category": "feature_request"
+      }
+    },
+    {
+      "name": "Critical Data Issue",
+      "description": "Customer reports potential data loss",
+      "request": {
+        "ticket_text": "URGENT: I logged in this morning and ALL my project files are gone! I had 6 months of work in there including client deliverables due this week. The folder shows empty but yesterday everything was there. This is a CRITICAL issue - I need immediate help!",
+        "priority": "critical",
+        "customer_id": "CUST-99999"
+      }
+    },
+    {
+      "name": "Account Access Request",
+      "description": "User needs help with account settings",
+      "request": {
+        "ticket_text": "I need to update my email address on my account from old@company.com to new@company.com. Also, can you add my colleague sarah@company.com as an admin on our team account? She needs access to manage team members while I'm on leave next month.",
+        "customer_id": "CUST-22222"
+      }
+    },
+    {
+      "name": "Integration Help",
+      "description": "Customer having trouble with third-party integration",
+      "request": {
+        "ticket_text": "I'm trying to connect my Slack workspace to get notifications but the authorization keeps failing. I click 'Allow' on the Slack permissions page and then get redirected back with an error saying 'Integration failed - please try again'. I've tried 5 times with the same result.",
+        "category": "technical",
+        "customer_id": "CUST-33333"
+      }
+    }
+  ],
+  "example_responses": [
+    {
+      "name": "Auto-Resolved Login Issue",
+      "response": {
+        "ticket_id": "TKT-20241224-A1B2C3D4",
+        "resolution_status": "auto_resolve",
+        "classification": {
+          "category": "login",
+          "severity": "high",
+          "urgency": "high",
+          "confidence": 0.92,
+          "key_issues": ["password reset not working", "invalid credentials error", "urgent access needed"],
+          "summary": "Customer unable to login despite password reset attempts, needs urgent access"
+        },
+        "quality_assessment": {
+          "decision": "auto_resolve",
+          "quality_score": 0.88,
+          "completeness_score": 0.85,
+          "escalation_reason": null
+        },
+        "final_response": "Hello,\n\nThank you for reaching out, and I understand how frustrating it is to be locked out of your account, especially with an important meeting coming up.\n\nBased on your description, the 'invalid credentials' error after password reset typically occurs due to one of these reasons:\n\n1. **Browser Cache**: Your browser may have cached the old password. Please clear your browser cache and cookies, or try logging in using an incognito/private window.\n\n2. **Email Mismatch**: Ensure you're using exactly the same email address (john@example.com) that's registered with your account.\n\n3. **Password Reset Link Expiry**: Password reset links expire after 24 hours. If you used an older link, please request a fresh one.\n\n**Immediate Steps:**\n1. Clear your browser cache or open an incognito window\n2. Go to the login page and click 'Forgot Password'\n3. Enter john@example.com\n4. Check your inbox (and spam folder) for the reset email\n5. Click the link and create a new password\n6. Try logging in immediately after\n\nIf you're still unable to access your account after these steps, please reply to this email and I'll escalate to our account recovery team for immediate assistance.\n\nBest regards,\nCustomer Support Team"
+      }
+    },
+    {
+      "name": "Escalated Critical Issue",
+      "response": {
+        "ticket_id": "TKT-20241224-E5F6G7H8",
+        "resolution_status": "escalate",
+        "classification": {
+          "category": "technical",
+          "severity": "critical",
+          "urgency": "immediate",
+          "confidence": 0.95,
+          "key_issues": ["data loss", "missing files", "critical business impact"],
+          "summary": "Customer reports all project files missing, potential data loss incident"
+        },
+        "quality_assessment": {
+          "decision": "escalate",
+          "quality_score": 0.65,
+          "completeness_score": 0.5,
+          "escalation_reason": "Critical severity issue requires human review",
+          "human_review_notes": "URGENT: Potential data loss incident. Customer reports 6 months of work missing. Verify with backend team immediately. Check for: 1) Accidental deletion 2) Account migration issues 3) Storage system failures. Priority: P1"
+        },
+        "final_response": "Hello,\n\nI understand this is an extremely concerning situation, and I want to assure you that we are treating this with the highest priority.\n\nI have immediately escalated your case to our senior technical team for urgent investigation. Here's what's happening:\n\n**Immediate Actions Being Taken:**\n1. Our data recovery team has been alerted\n2. We are checking our backup systems for your files\n3. A senior engineer will investigate your account storage\n\n**While We Investigate:**\n- Please do NOT make any changes to your account\n- Do NOT attempt to re-upload or recreate files\n- This helps preserve any recovery options\n\n**Next Steps:**\nA senior support specialist will contact you within the next 2 hours with an update. Given the urgency, please reply with a phone number where we can reach you directly.\n\nWe take data integrity extremely seriously and will do everything possible to recover your files.\n\nSincerely,\nCustomer Support Team\n\n[ESCALATION REF: ESC-CRIT-2024-001]"
+      }
+    }
+  ]
+}

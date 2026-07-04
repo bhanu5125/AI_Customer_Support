@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Password Reset Not Working",
+    "content": "If password reset emails are not arriving, first check spam/junk folders. Ensure the email address matches the account. Try using a different browser or clearing cache. If issues persist, contact support with account verification details for manual reset. Password reset links expire after 24 hours.",
+    "source": "FAQ-001",
+    "category": "login",
+    "type": "faq"
+  },
+  {
+    "title": "Account Locked After Multiple Failed Attempts",
+    "content": "Accounts are automatically locked after 5 failed login attempts for security. The lockout period is 30 minutes. To unlock immediately: 1) Use the 'Forgot Password' link 2) Verify your identity via email 3) Create a new password. If you're still locked out, contact support with your account email and last successful login date.",
+    "source": "FAQ-002",
+    "category": "login",
+    "type": "faq"
+  },
+  {
+    "title": "Two-Factor Authentication Issues",
+    "content": "If 2FA codes aren't working: 1) Ensure device time is synced (automatic time setting) 2) Use backup codes if available 3) Try the 'Resend Code' option 4) Check if authenticator app needs updating. For lost 2FA device, contact support with government ID for identity verification and 2FA reset.",
+    "source": "FAQ-003",
+    "category": "login",
+    "type": "faq"
+  },
+  {
+    "title": "Billing Discrepancy Resolution",
+    "content": "For unexpected charges: 1) Check billing history in Account Settings > Billing 2) Review active subscriptions and add-ons 3) Verify no family members made purchases. For refund requests: Submit within 30 days of charge, include transaction ID, and explain the discrepancy. Refunds typically process within 5-7 business days.",
+    "source": "FAQ-004",
+    "category": "billing",
+    "type": "faq"
+  },
+  {
+    "title": "Subscription Cancellation Process",
+    "content": "To cancel subscription: 1) Go to Account Settings > Subscription 2) Click 'Cancel Subscription' 3) Complete the cancellation survey 4) Confirm cancellation. You'll retain access until the current billing period ends. Partial refunds are available within first 7 days. Annual subscriptions can be prorated upon request.",
+    "source": "FAQ-005",
+    "category": "billing",
+    "type": "faq"
+  },
+  {
+    "title": "Payment Method Update",
+    "content": "To update payment method: 1) Navigate to Account > Payment Methods 2) Click 'Add New' or 'Edit' existing 3) Enter new card details 4) Set as default if desired. Supported methods: Visa, Mastercard, Amex, PayPal. Failed payment? Update method within 3 days to avoid service interruption.",
+    "source": "FAQ-006",
+    "category": "billing",
+    "type": "faq"
+  },
+  {
+    "title": "Application Performance Slow",
+    "content": "For slow performance: 1) Clear browser cache and cookies 2) Disable browser extensions temporarily 3) Check internet speed (minimum 5Mbps recommended) 4) Try incognito/private mode 5) Update browser to latest version. For app: Force close and restart, check for updates, ensure sufficient device storage (500MB free minimum).",
+    "source": "FAQ-007",
+    "category": "performance",
+    "type": "faq"
+  },
+  {
+    "title": "Application Crashes Troubleshooting",
+    "content": "If application crashes frequently: 1) Update to latest version 2) Clear app cache (Settings > Storage > Clear Cache) 3) Reinstall the application 4) Check device compatibility (iOS 14+, Android 10+) 5) Free up device memory. Collect crash logs: Settings > Support > Send Diagnostics, then contact support with device model and OS version.",
+    "source": "FAQ-008",
+    "category": "performance",
+    "type": "faq"
+  },
+  {
+    "title": "File Upload Errors",
+    "content": "File upload issues resolution: 1) Check file size (max 100MB per file) 2) Verify supported formats (.pdf, .doc, .jpg, .png, .xlsx) 3) Ensure stable internet connection 4) Try a different browser 5) Disable VPN temporarily. For bulk uploads, use desktop app for better reliability. Contact support if uploads fail consistently with error code.",
+    "source": "FAQ-009",
+    "category": "technical",
+    "type": "faq"
+  },
+  {
+    "title": "Integration Connection Failed",
+    "content": "For failed integrations: 1) Revoke and re-authorize the connection 2) Check if third-party service is operational 3) Verify API permissions are correctly set 4) Update integration credentials if recently changed 5) Check our status page for known issues. Supported integrations: Slack, Google Workspace, Microsoft 365, Salesforce, Zapier.",
+    "source": "FAQ-010",
+    "category": "technical",
+    "type": "faq"
+  },
+  {
+    "title": "Data Export Request",
+    "content": "To export your data: 1) Go to Settings > Privacy > Export Data 2) Select data categories to export 3) Choose format (JSON or CSV) 4) Click 'Request Export' 5) Download link sent to email within 24-48 hours. Export includes: profile data, activity history, uploaded files, and preferences. GDPR requests processed within 30 days.",
+    "source": "FAQ-011",
+    "category": "account",
+    "type": "faq"
+  },
+  {
+    "title": "Profile Information Update",
+    "content": "To update profile: 1) Click profile icon > Settings 2) Select 'Personal Information' 3) Edit fields as needed 4) Click 'Save Changes'. Name changes require verification. Email changes trigger confirmation to both old and new addresses. Some fields may be locked for verified accounts - contact support for assistance.",
+    "source": "FAQ-012",
+    "category": "account",
+    "type": "faq"
+  },
+  {
+    "title": "Team Member Access Management",
+    "content": "Managing team access: 1) Go to Settings > Team 2) Click 'Invite Member' or select existing member 3) Assign role (Admin, Editor, Viewer) 4) Set permissions per project/folder. To remove: Select member > Remove from Team. Admins can transfer ownership. Activity logs available for audit under Team > Activity.",
+    "source": "FAQ-013",
+    "category": "account",
+    "type": "faq"
+  },
+  {
+    "title": "Mobile App Sync Issues",
+    "content": "If mobile app isn't syncing: 1) Pull down to force refresh 2) Check internet connectivity 3) Log out and log back in 4) Enable background app refresh in device settings 5) Update to latest app version. Sync issues can occur with poor connectivity - use offline mode for uninterrupted work, changes sync when online.",
+    "source": "FAQ-014",
+    "category": "technical",
+    "type": "faq"
+  },
+  {
+    "title": "Notification Settings Configuration",
+    "content": "Customize notifications: 1) Settings > Notifications 2) Toggle email/push/SMS preferences 3) Set quiet hours for no disturbances 4) Choose notification frequency (instant, daily digest, weekly) 5) Select specific events to be notified about. Mobile: Also check device notification settings for the app.",
+    "source": "FAQ-015",
+    "category": "account",
+    "type": "faq"
+  },
+  {
+    "title": "Refund Policy Overview",
+    "content": "Refund eligibility: Full refund within 7 days of purchase, no questions asked. 8-30 days: Prorated refund based on usage. After 30 days: Case-by-case basis for service issues. Annual plans: Prorated refund available. Process: Submit request via Account > Billing > Request Refund. Include order number and reason. Processing time: 5-7 business days.",
+    "source": "POLICY-001",
+    "category": "billing",
+    "type": "policy"
+  },
+  {
+    "title": "Service Level Agreement Summary",
+    "content": "SLA commitments: 99.9% uptime guarantee for Business/Enterprise plans. Scheduled maintenance: Sundays 2-4 AM UTC with 48hr notice. Unplanned downtime exceeding SLA: Service credits available (10% per hour, max 30% monthly). Report downtime via status.example.com or support ticket for credit request.",
+    "source": "POLICY-002",
+    "category": "technical",
+    "type": "policy"
+  },
+  {
+    "title": "Previous Ticket: Login Loop Issue",
+    "content": "Customer reported being stuck in login loop. Resolution: Issue caused by corrupted session cookies. Steps taken: 1) Cleared all cookies for domain 2) Reset browser cache 3) Tested in incognito mode 4) Confirmed login successful. Root cause: Ad blocker was interfering with auth cookies. Advised whitelisting domain in ad blocker.",
+    "source": "TICKET-2024-0892",
+    "category": "login",
+    "type": "past_ticket"
+  },
+  {
+    "title": "Previous Ticket: Double Charge Resolution",
+    "content": "Customer charged twice for monthly subscription. Investigation found duplicate payment processor webhook. Resolution: 1) Identified duplicate transaction IDs 2) Processed refund for second charge ($29.99) 3) Added transaction to monitoring list 4) Confirmed with payment team to prevent recurrence. Refund completed in 3 business days.",
+    "source": "TICKET-2024-1156",
+    "category": "billing",
+    "type": "past_ticket"
+  },
+  {
+    "title": "Previous Ticket: API Rate Limiting",
+    "content": "Enterprise customer hitting API rate limits during peak hours. Resolution: 1) Analyzed usage patterns 2) Identified inefficient polling implementation 3) Recommended webhook integration instead 4) Temporarily increased rate limit to 1000 req/min 5) Provided API optimization guide. Customer implemented webhooks, reduced API calls by 80%.",
+    "source": "TICKET-2024-0743",
+    "category": "technical",
+    "type": "past_ticket"
+  }
+]
